@@ -1,8 +1,8 @@
-# FF14 离线试装器 2.2
+# FF14 离线试装器 2.3
 
 **TAKIKAWA** · Windows x64
 
-[下载完整程序（139 MB）](https://github.com/Maago664/FF14Preview/releases/download/v2.2/FF14Preview-v2.2-win-x64.zip)　·　[查看发布页](https://github.com/Maago664/FF14Preview/releases/tag/v2.2)　·　[使用说明原文](./使用说明.txt)
+[下载完整程序（139 MB）](https://github.com/NADESHIKO664/FF14Preview/releases/download/v2.3/FF14Preview-v2.3-win-x64.zip)　·　[查看发布页](https://github.com/NADESHIKO664/FF14Preview/releases/tag/v2.3)　·　[使用说明原文](./使用说明.txt)
 
 请下载上面的完整程序。GitHub 自动生成的 Source code 压缩包只含仓库里的说明文件。
 
